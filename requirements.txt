@@ -1,0 +1,10 @@
+yfinance>=0.2.31
+finnhub-python>=2.4.19
+pandas>=2.1.0
+numpy>=1.24.0
+ta>=0.11.0
+textblob>=0.18.0
+streamlit>=1.29.0
+plotly>=5.18.0
+schedule>=1.2.1
+pytz>=2023.3

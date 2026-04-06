@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+*.db
+data/cache.db
+data/alerts.db
+backtest/trade_log.csv
+.DS_Store
+*.sqlite3
+*.db-shm
+*.db-wal
+.claude/
